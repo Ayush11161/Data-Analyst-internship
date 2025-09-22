@@ -1,10 +1,10 @@
 # Mall Customers Dataset - Data Cleaning
 
-## 📌 Overview
+## Overview
 This repository contains the **cleaned version** of the Mall Customers dataset.  
 The dataset was cleaned and preprocessed using Python (Pandas).
 
-## 🧹 Steps Performed
+## Steps Performed
 
 ### 1. Load Dataset
 - Imported the dataset using `pandas.read_csv()`.
@@ -38,7 +38,7 @@ The dataset was cleaned and preprocessed using Python (Pandas).
 ### 9. Save Cleaned Dataset
 - Exported the cleaned dataset as `mall_customers_cleaned.csv`.
 
-## 📊 Summary
+## Summary
 
 | Metric              | Value        |
 |--------------------|-------------|
@@ -48,11 +48,11 @@ The dataset was cleaned and preprocessed using Python (Pandas).
 | Missing Values    | 0 |
 | Outliers Capped   | 2 (annual_income_k) |
 
-## 📂 Files Included
+## Files Included
 - `mall_customers_cleaned.csv` → Cleaned dataset
 - `README.md` → This file (cleaning summary)
 
-## 🚀 Tools Used
+## Tools Used
 - Python 3.12
 - Pandas Library
 
